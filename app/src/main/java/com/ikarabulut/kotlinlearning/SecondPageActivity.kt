@@ -21,6 +21,6 @@ class SecondPageActivity : AppCompatActivity() {
     }
 
     fun testFun(){
-        println("test")
+        println("Github repo commit test")
     }
 }
